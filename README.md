@@ -76,9 +76,9 @@ https://github.com/kalviumcommunity/S86_Charitha_Capstone_DriveHub
 
 <p align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Charitha2937&show_icons=true&theme=tokyonight"/>
+<img src="https://github-readme-stats.vercel.app/api?username=charitha-thirumalasetty&show_icons=true&theme=tokyonight"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Charitha2937&layout=compact&theme=tokyonight"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=charitha-thirumalasetty&layout=compact&theme=tokyonight"/>
 
 </p>
 
@@ -87,7 +87,7 @@ https://github.com/kalviumcommunity/S86_Charitha_Capstone_DriveHub
 # 🔥 GitHub Streak
 
 <p align="center">
-<img src="https://streak-stats.demolab.com/?user=Charitha2937&theme=tokyonight"/>
+<img src="https://streak-stats.demolab.com/?user=charitha-thirumalasetty&theme=tokyonight"/>
 </p>
 
 ---
@@ -95,7 +95,7 @@ https://github.com/kalviumcommunity/S86_Charitha_Capstone_DriveHub
 # 📈 Contribution Graph
 
 <p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Charitha2937&theme=tokyo-night"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=charitha-thirumalasetty&theme=tokyo-night"/>
 </p>
 
 ---
